@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script async src="script.js"></script>
+    <style>
+        /* style this to do list */
+        #todoContainer {
+            max-width: 500px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        .inputsection {
+            display: flex;
+            gap: 10px;
+            margin-bottom: 20px;
+        }
+        #inputField {
+            flex-grow: 1;
+            padding: 10px;
+            outline: none;
+        }
+        button {
+            padding: 10px 20px;
+            background-color: skyblue;
+            border-radius: 10px;
+            border: none;
+        }
+        #todolist {
+            list-style-type: none;
+            padding: 0;
+        }
+        .listitem {
+            background-color: #f9f9f9;
+            padding: 10px;
+            margin-bottom: 5px;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+<body>
+   
+
+    <div id="todoContainer">
+        <h1>Todo List</h1>
+        <div class="inputsection">
+            <input id="inputField" type="text">
+                <button onclick="additem()">Add item</button>
+
+        </div>
+        <ul id="todolist">
+          
+        </ul>
+    </div>
+    
+</body>
+</html>
